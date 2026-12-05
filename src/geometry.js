@@ -15,8 +15,8 @@ export function validateParameters(p) {
   for (const key of Object.keys(defaults))
     if (!Number.isFinite(p[key]))
       throw new Error("Please enter valid dimensions.");
-  if (p.size < 15 || p.size > 300)
-    throw new Error("Contour width must be between 15 and 300 mm.");
+  if (p.size < 1 || p.size > 300)
+    throw new Error("Contour width must be between 1 and 300 mm.");
   if (p.height < 2 || p.height > 50)
     throw new Error("Wall height must be between 2 and 50 mm.");
   if (p.wall < 0.4 || p.wall > 5)

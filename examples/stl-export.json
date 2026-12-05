@@ -1,0 +1,312 @@
+[
+  {
+    "input": "stern.svg",
+    "output": "stern.stl",
+    "parameters": {
+      "size": 15,
+      "height": 15,
+      "wall": 1.5,
+      "taper": 10,
+      "tip": 0.1,
+      "base": 8,
+      "margin": 6.5
+    },
+    "longestContourSideMm": 15,
+    "bounds": {
+      "min": [
+        -13.562029160559177,
+        -13.50214459002018,
+        0
+      ],
+      "max": [
+        13.54526586830616,
+        13.124084241688251,
+        23
+      ]
+    },
+    "triangles": 2770,
+    "volumeMm3": 4871.817786693402,
+    "manifoldStatus": "NoError",
+    "connectedPieces": 1,
+    "warnings": []
+  },
+  {
+    "input": "raute.svg",
+    "output": "raute.stl",
+    "parameters": {
+      "size": 10.730088495575222,
+      "height": 15,
+      "wall": 1.5,
+      "taper": 10,
+      "tip": 0.1,
+      "base": 8,
+      "margin": 6.5
+    },
+    "longestContourSideMm": 15.000000000000002,
+    "bounds": {
+      "min": [
+        -12.439634069800377,
+        -14.218785278499126,
+        0
+      ],
+      "max": [
+        12.439634069800377,
+        14.218785278499126,
+        23
+      ]
+    },
+    "triangles": 692,
+    "volumeMm3": 4219.9616275220305,
+    "manifoldStatus": "NoError",
+    "connectedPieces": 1,
+    "warnings": []
+  },
+  {
+    "input": "herz.svg",
+    "output": "herz.stl",
+    "parameters": {
+      "size": 15,
+      "height": 15,
+      "wall": 1.5,
+      "taper": 10,
+      "tip": 0.1,
+      "base": 8,
+      "margin": 6.5
+    },
+    "longestContourSideMm": 15,
+    "bounds": {
+      "min": [
+        -14.745730757713318,
+        -13.046995662152767,
+        0
+      ],
+      "max": [
+        14.745730772614479,
+        13.987096190452576,
+        23
+      ]
+    },
+    "triangles": 7760,
+    "volumeMm3": 4970.558435011663,
+    "manifoldStatus": "NoError",
+    "connectedPieces": 1,
+    "warnings": []
+  },
+  {
+    "input": "kreis.svg",
+    "output": "kreis.stl",
+    "parameters": {
+      "size": 15,
+      "height": 15,
+      "wall": 1.5,
+      "taper": 10,
+      "tip": 0.1,
+      "base": 8,
+      "margin": 6.5
+    },
+    "longestContourSideMm": 15,
+    "bounds": {
+      "min": [
+        -14.75,
+        -14.7485566213727,
+        0
+      ],
+      "max": [
+        14.75,
+        14.75,
+        23
+      ]
+    },
+    "triangles": 6480,
+    "volumeMm3": 5212.693362843517,
+    "manifoldStatus": "NoError",
+    "connectedPieces": 1,
+    "warnings": []
+  },
+  {
+    "input": "oval.svg",
+    "output": "oval.stl",
+    "parameters": {
+      "size": 10.991330569166982,
+      "height": 15,
+      "wall": 1.5,
+      "taper": 10,
+      "tip": 0.1,
+      "base": 8,
+      "margin": 6.5
+    },
+    "longestContourSideMm": 15.000000000000002,
+    "bounds": {
+      "min": [
+        -12.739872448146343,
+        -14.748853959143162,
+        0
+      ],
+      "max": [
+        12.739745438098907,
+        14.75,
+        23
+      ]
+    },
+    "triangles": 7946,
+    "volumeMm3": 4707.264274423625,
+    "manifoldStatus": "NoError",
+    "connectedPieces": 1,
+    "warnings": []
+  },
+  {
+    "input": "kapsel.svg",
+    "output": "kapsel.stl",
+    "parameters": {
+      "size": 10.498915401301518,
+      "height": 15,
+      "wall": 1.5,
+      "taper": 10,
+      "tip": 0.1,
+      "base": 8,
+      "margin": 6.5
+    },
+    "longestContourSideMm": 15,
+    "bounds": {
+      "min": [
+        -12.499457702040672,
+        -14.748924478888512,
+        0
+      ],
+      "max": [
+        12.499457702040672,
+        14.75,
+        23
+      ]
+    },
+    "triangles": 7794,
+    "volumeMm3": 4786.005264206193,
+    "manifoldStatus": "NoError",
+    "connectedPieces": 1,
+    "warnings": []
+  },
+  {
+    "input": "blitz.svg",
+    "output": "blitz.stl",
+    "parameters": {
+      "size": 10.540834845735027,
+      "height": 15,
+      "wall": 1.5,
+      "taper": 10,
+      "tip": 0.1,
+      "base": 8,
+      "margin": 6.5
+    },
+    "longestContourSideMm": 15,
+    "bounds": {
+      "min": [
+        -11.525007158517838,
+        -12.344411499798298,
+        0
+      ],
+      "max": [
+        11.475313819944859,
+        12.850497350096703,
+        23
+      ]
+    },
+    "triangles": 13122,
+    "volumeMm3": 3852.2589243553884,
+    "manifoldStatus": "NoError",
+    "connectedPieces": 1,
+    "warnings": []
+  },
+  {
+    "input": "quadrat.svg",
+    "output": "quadrat.stl",
+    "parameters": {
+      "size": 15,
+      "height": 15,
+      "wall": 1.5,
+      "taper": 10,
+      "tip": 0.1,
+      "base": 8,
+      "margin": 6.5
+    },
+    "longestContourSideMm": 15,
+    "bounds": {
+      "min": [
+        -14.749617770314217,
+        -14.749617770314217,
+        0
+      ],
+      "max": [
+        14.749617770314217,
+        14.749617770314217,
+        23
+      ]
+    },
+    "triangles": 658,
+    "volumeMm3": 6160.420485291334,
+    "manifoldStatus": "NoError",
+    "connectedPieces": 1,
+    "warnings": []
+  },
+  {
+    "input": "dreieck.svg",
+    "output": "dreieck.stl",
+    "parameters": {
+      "size": 15,
+      "height": 15,
+      "wall": 1.5,
+      "taper": 10,
+      "tip": 0.1,
+      "base": 8,
+      "margin": 6.5
+    },
+    "longestContourSideMm": 15,
+    "bounds": {
+      "min": [
+        -14.25638572871685,
+        -14.295633897185326,
+        0
+      ],
+      "max": [
+        14.251570500433445,
+        13.435240931808949,
+        23
+      ]
+    },
+    "triangles": 1520,
+    "volumeMm3": 4932.122466315915,
+    "manifoldStatus": "NoError",
+    "connectedPieces": 1,
+    "warnings": []
+  },
+  {
+    "input": "rechteck.svg",
+    "output": "rechteck.stl",
+    "parameters": {
+      "size": 15,
+      "height": 15,
+      "wall": 1.5,
+      "taper": 10,
+      "tip": 0.1,
+      "base": 8,
+      "margin": 6.5
+    },
+    "longestContourSideMm": 15,
+    "bounds": {
+      "min": [
+        -14.749411717057228,
+        -12.120044708251953,
+        0
+      ],
+      "max": [
+        14.749411717057228,
+        12.120044708251953,
+        23
+      ]
+    },
+    "triangles": 680,
+    "volumeMm3": 5287.405109240459,
+    "manifoldStatus": "NoError",
+    "connectedPieces": 1,
+    "warnings": []
+  }
+]
