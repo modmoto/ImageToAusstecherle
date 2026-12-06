@@ -12,6 +12,8 @@ export const defaults = {
 };
 
 export function validateParameters(p) {
+  if (p.supportWidth !== undefined && (!Number.isFinite(p.supportWidth) || p.supportWidth < 0.4 || p.supportWidth > 20))
+    throw new Error("Support width must be between 0.4 and 20 mm.");
   for (const key of Object.keys(defaults))
     if (!Number.isFinite(p[key]))
       throw new Error("Please enter valid dimensions.");

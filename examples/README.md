@@ -13,6 +13,9 @@ Alle Motive haben eine transparente Fläche und eine schwarze Silhouette mit phy
 9. [Dreieck](dreieck.svg)
 10. [Rechteck](rechteck.svg) – 400 × 260, mit geraden Seiten und rechten Winkeln.
 
+11. [Penis](penis.svg) – stilisierte Silhouette ohne innere Aussparungen.
+12. [Boobies](boobies.svg) – Breite, flache Brustkontur eng nach Bildvorlage mit weich geschwungener, geschlossener Oberkante und zwei inneren Nippel-Schneidkonturen. Ausnahme: 0,6 mm Wandstärke und je drei 0,8 mm breite Verbindungsstege auf Sockelhöhe (8 mm).
+
 Das ältere Beispiel `schlange.svg` bleibt zusätzlich erhalten.
 
 ## Probelauf
@@ -35,6 +38,6 @@ Der Probelauf verwendet das PNG derselben Stern-Geometrie, die auch `stern.svg` 
 
 Die 15 mm beziehen sich auf das Motiv, nicht auf den außen überstehenden Sockel. Die App verwendet beim Import ihre eigene Konturbreite; die mm-Angaben der SVG überschreiben diese Einstellung nicht automatisch.
 
-## Zehn STL-Ausgaben
+## Zwölf STL-Ausgaben
 
-`npm run examples:stl` liest die zehn SVGs und schreibt die jeweils gleichnamige STL direkt daneben in diesen Ordner. Alle Motive haben 15 mm an der längsten Konturseite, 8 mm Sockelhöhe und 8 mm gesamte Sockelbreite. Es gibt keine inneren Aussparungen oder Verbindungsstege. Der Außenrand vergrößert die Abmessungen des Werkzeugs gegenüber dem Motiv. `stl-export.json` enthält Parameter und Prüfergebnisse aller zehn Exporte.
+`npm run examples:stl` liest die zwölf SVGs und schreibt die jeweils gleichnamige STL direkt daneben in diesen Ordner. Alle Motive haben 15 mm an der längsten Konturseite, 8 mm Sockelhöhe und 8 mm gesamte Sockelbreite. Bis auf Boobies gibt es keine inneren Aussparungen oder Verbindungsstege. Boobies hat zwei Nippel-Schneidkonturen mit je drei 0,8 mm breiten Stegen auf Sockelhöhe. Der Außenrand vergrößert die Abmessungen des Werkzeugs gegenüber dem Motiv. `stl-export.json` enthält Parameter und Prüfergebnisse aller zwölf Exporte.

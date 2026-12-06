@@ -77,7 +77,7 @@ export function planSupports(api, inner, rim, openings, inserts, p, keep) {
       for (const { a, b, length } of pairs) {
         if (length < 1e-4) continue;
         const section = new api.CrossSection([
-          rectangle(a, b, p.margin, p.wall / 2),
+          rectangle(a, b, p.supportWidth ?? p.margin, p.wall / 2),
         ]);
         const inside = section.intersect(rim.flange);
         const fits = section.area() - inside.area() < 1e-5;
