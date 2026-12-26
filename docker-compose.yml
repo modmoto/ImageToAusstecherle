@@ -3,6 +3,13 @@ services:
     image: modmoto/image-to-ausstecherle:${TAG:-latest}
     container_name: image-to-ausstecherle-${CONTAINER_SUFFIX}
     restart: unless-stopped
+    environment:
+      # who runs the site, shown on the imprint and privacy page
+      - OPERATOR_NAME=${OPERATOR_NAME:-}
+      - OPERATOR_STREET=${OPERATOR_STREET:-}
+      - OPERATOR_CITY=${OPERATOR_CITY:-}
+      - OPERATOR_PHONE=${OPERATOR_PHONE:-}
+      - OPERATOR_EMAIL=${OPERATOR_EMAIL:-}
     expose:
       - "80"
     healthcheck:
